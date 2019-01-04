@@ -1,3 +1,7 @@
+_Please note: Bash Notes is still in progress_
+***
+
+
 ### 1.1 Common shell programs
 - shell scripts are interpreted, not compiled
 - there are different types of shell scripts. Bash is the most common, but there's also sh, csh, tcsh, ksh... according to cat /etc/shells, this computer has: 

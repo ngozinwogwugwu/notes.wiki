@@ -12,6 +12,7 @@ You build the app using the command `docker build`, which creates the image (you
 You run the app using `docker run` (you can specify things like the port)
   * use the tag -d to run the container in the background. To kill the process, use the command `docker container stop <process ID>`. Grab the process ID from the `docker container ls` command
 
+- note: if you want to use bash to look around the container, use the command `docker exec -it <container id> bash`
 
 Docker has registries. These are like git repos, but for docker images. Log in using the command `docker login`
 You should tag your images when you push them to registries. The syntax for this is `docker tag image username/repository:tag`

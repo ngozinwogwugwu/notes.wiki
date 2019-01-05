@@ -3,3 +3,5 @@
 View page at: http://localhost:8080/
 View mongo-express at: http://localhost:8081/
 
+docker compose up web
+docker build web

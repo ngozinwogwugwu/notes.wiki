@@ -3,12 +3,6 @@ Data has replaced raw CPU power as the limiting factor for computer systems. It'
 - high volume
 - complex
 - changing in real time
-For data intensive applications, we need five things:
-1. Databases
-2. Caches
-3. Search Indexes
-4. Stream Processing
-5. Batch Processing
 
 ### Thinking about Data Systems
 Lots of tools (like databases, queues, caches) are types of data systems, so it's a pretty broad category. They're important to think about, though, because *applications are usually just a collection of data systems*.
@@ -16,6 +10,30 @@ Lots of tools (like databases, queues, caches) are types of data systems, so it'
 When building a product, it's important to consider both *functional* and *nonfunctional* requirements.
 - *functional requirements* describe what a system should do
 - *nonfunctional requirements* include security, reliability, scalability and maintainability
+
+For data intensive applications, we need five things:
+1. Databases
+2. Caches
+3. Search Indexes
+4. Stream Processing
+5. Batch Processing
+
+## Table of Contents
+- [Reliability](#Reliability)
+  - [**fault** vs **failure**:](#fault-vs-failure:)
+  - [Hardware Faults](#Hardware-Faults)
+  - [Software Errors](#Software-Errors)
+  - [Human Errors](#Human-Errors)
+- [Scalability](#Scalability)
+  - [Determining Load](#Determining-Load)
+  - [Measuring Performance](#Measuring-Performance)
+  - [latency vs response time](#latency-vs-response-time)
+  - [Strategies for Scaling](#Strategies-for-Scaling)
+- [Maintainability](#Maintainability)
+  - [Operability](#Operability)
+  - [Simplicity](#Simplicity)
+  - [Evolvability](#Evolvability)
+
 
 ## Reliability
 Reliable systems tolerate user error, abuse and large loads.
@@ -39,7 +57,7 @@ There's not quick fix, but partial solutions include:
 - unit tests, integration tests
 - monitoring
 
-### Human Erros
+### Human Errors
 Humans are *really* unreliable. To get areound this, use good UIs, sandboxes, failing hard/loudly, integration/unit tests, detailed monitoring and good processes
 
 ## Scalability

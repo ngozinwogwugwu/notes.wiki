@@ -20,7 +20,7 @@ For data intensive applications, we need five things:
 
 ## Table of Contents
 - [Reliability](#Reliability)
-  - [**fault** vs **failure**:](#fault-vs-failure:)
+  - [fault vs failure:](#fault-vs-failure:)
   - [Hardware Faults](#Hardware-Faults)
   - [Software Errors](#Software-Errors)
   - [Human Errors](#Human-Errors)

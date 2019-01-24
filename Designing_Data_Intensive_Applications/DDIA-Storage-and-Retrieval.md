@@ -153,3 +153,4 @@ Another way to get around the huge amount of raw data is to precompute it. If, f
 - **Materialized Views**: A cache of results in the form of a table. A drawback to these is that you need to update them every time you enter new information (write overhead).
 - **Virtual Views**: A shortcut for writing queries
 - **Data Cubes**: A grid of aggregates grouped by dimention. This makes a lot of queries faster, but it's not good for edge cases. The edge cases just use the raw data
+

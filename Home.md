@@ -1,3 +1,5 @@
+## February 2019 reading:
+- Chapter 4: [Encoding and Evolution](https://github.com/ngozinwogwugwu/notes/wiki/DDIA-Encoding-and-Evolution)
 
 ## January 2019 reading:
 - Chapter 1: [Reliable, Maintainable & Scalable Applications](https://github.com/ngozinwogwugwu/notes/wiki/DDIA-Reliable-Maintainable-Scalable-Applications)

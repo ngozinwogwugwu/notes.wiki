@@ -1,3 +1,7 @@
+## March 2019 reading:
+- Chapter 5: [Replication]()
+- [March Articles](https://github.com/ngozinwogwugwu/notes/wiki/March-Articles)
+
 ## February 2019 reading:
 - Chapter 4: [Encoding and Evolution](https://github.com/ngozinwogwugwu/notes/wiki/DDIA-Encoding-and-Evolution)
 

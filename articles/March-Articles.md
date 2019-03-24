@@ -6,7 +6,7 @@
 - Eichmann was tried and hung in Jerusalem in 1961/1962
 
 [Vogue: Self Respect](https://www.vogue.com/article/joan-didion-self-respect-essay-1961)
-- It was uncomfortable when the author realized that "passive virtues which had won [her] approval as a child automatically guaranteed" her a good life
+- It was uncomfortable when the author realized that she had been assuming, wrongly, that "passive virtues which had won [her] approval as a child automatically guaranteed" her a good life
 - "The charms that work on others count for nothing" when you're examining yourself
 - "people with self-respect have the courage of their mistakes". When they've made a mistake, they don't look to others to absolve them.
 - People with self respect engage in things, even if the outcome isn't assured

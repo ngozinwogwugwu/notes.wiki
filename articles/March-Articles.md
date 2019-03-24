@@ -1,6 +1,6 @@
 # March Articles
 [NYT Obituary: Rafi Eitan, Israeli Spymaster](https://www.nytimes.com/2019/03/23/obituaries/rafi-eitan-dead.html?smid=nytcore-ios-share)
-- known for kidnapping Adolf Eichmann from Argentina (Argentina protested it as a violation of their soverenty)
+- known for kidnapping Adolf Eichmann (a Nazi war criminal) from Argentina (Argentina protested it as a violation of their soverenty)
 - Eitan tracked him down and snatched him as he got off a bus!
 - He got him out of the country by forcing him to change into an El Al crewmember's clothes and drink a bottle of whisky. They said he was a crewmember who was "under the weather" and got him on the plane
 - Eichmann was tried and hung in Jerusalem in 1961/1962

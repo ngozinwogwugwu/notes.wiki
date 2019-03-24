@@ -5,6 +5,9 @@
 - He got him out of the country by forcing him to change into an El Al crewmember's clothes and drink a bottle of whisky. They said he was a crewmember who was "under the weather" and got him on the plane
 - Eichmann was tried and hung in Jerusalem in 1961/1962
 
+[First Things: Charles De Gaulle](https://www.firstthings.com/article/2019/04/a-certain-idea-of-france)
+- 
+
 [Vogue: Self Respect](https://www.vogue.com/article/joan-didion-self-respect-essay-1961)
 - It was uncomfortable when the author realized that she had been assuming, wrongly, that "passive virtues which had won [her] approval as a child automatically guaranteed" her a good life
 - "The charms that work on others count for nothing" when you're examining yourself

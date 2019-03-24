@@ -6,7 +6,8 @@
 - Eichmann was tried and hung in Jerusalem in 1961/1962
 
 [First Things: Charles De Gaulle](https://www.firstthings.com/article/2019/04/a-certain-idea-of-france)
-- 
+- thing
+- thing
 
 [Vogue: Self Respect](https://www.vogue.com/article/joan-didion-self-respect-essay-1961)
 - It was uncomfortable when the author realized that she had been assuming, wrongly, that "passive virtues which had won [her] approval as a child automatically guaranteed" her a good life
@@ -15,7 +16,8 @@
 - People with self respect engage in things, even if the outcome isn't assured
 - The ability to say *no* to others "without drowning in self-reproach" is one benefit to self respect
 - *" If we do not respect ourselves, we are on the one hand forced to despise those who have so few resources as to consort with us, so little perception as to remain blind to our fatal weak- nesses."*
-- When we present a version of ourselves that don't exist to the people around us, we are "determined to live out their false notions of us"
+- When we present a version of ourselves that doesn
+t exist to the people around us, we are "determined to live out their false notions of us"
 
 [NYT: Tech and Doctors](https://www.nytimes.com/interactive/2018/05/16/magazine/health-issue-what-we-lose-with-data-driven-medicine.html?auth=login-email)
 - *"For every one hour we spend cumulatively with patients, studies have shown, we spend nearly two hours on our primitive Electronic Health Records, or “E.H.R.s,” and another hour or two during sacred personal time."*

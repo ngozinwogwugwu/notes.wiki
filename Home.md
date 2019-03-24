@@ -1,5 +1,5 @@
 ## March 2019 reading:
-- Chapter 5: [Replication]()
+- Chapter 5: [Replication](https://github.com/ngozinwogwugwu/notes/wiki/DDIA-Replication)
 - [March Articles](https://github.com/ngozinwogwugwu/notes/wiki/March-Articles)
 
 ## February 2019 reading:

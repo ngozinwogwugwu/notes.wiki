@@ -1,6 +1,8 @@
 _Please note: Bash Notes is still in progress_
 ***
 
+### Source:
+[Bash Guide for Beginners](https://www.tldp.org/LDP/Bash-Beginners-Guide/Bash-Beginners-Guide.pdf)
 
 ### 1.1 Common shell programs
 - shell scripts are interpreted, not compiled

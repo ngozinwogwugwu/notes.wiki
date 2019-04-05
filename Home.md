@@ -1,10 +1,10 @@
 ## Designing Data-Intensive Applications
-- [Source](https://dataintensive.net/)
 - Chapter 1: [Reliable, Maintainable & Scalable Applications](https://github.com/ngozinwogwugwu/notes/wiki/DDIA-Reliable-Maintainable-Scalable-Applications)
 - Chapter 2: [Data Models and Query Languages](https://github.com/ngozinwogwugwu/notes/wiki/DDIA-Data-Models-and-Query-Languages)
 - Chapter 3: [Storage and Retrieval](https://github.com/ngozinwogwugwu/notes/wiki/DDIA-Storage-and-Retrieval)
 - Chapter 4: [Encoding and Evolution](https://github.com/ngozinwogwugwu/notes/wiki/DDIA-Encoding-and-Evolution)
 - Chapter 5: [Replication](https://github.com/ngozinwogwugwu/notes/wiki/DDIA-Replication)
+- [Source](https://dataintensive.net/)
 
 ## Recurse Center Learning
 - [Machine Learning](https://github.com/ngozinwogwugwu/notes/wiki/Machine-Learning-Notes)

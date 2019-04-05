@@ -7,7 +7,7 @@
 - Chapter 5: [Replication](https://github.com/ngozinwogwugwu/notes/wiki/DDIA-Replication)
 
 ## Recurse Center Learning
-- [Machine Learning](https://github.com/ngozinwogwugwu/notes/wiki/MongoDB/machine_learning_notes)
+- [Machine Learning](https://github.com/ngozinwogwugwu/notes/wiki/Machine-Learning-Notes)
 
 ## Databases
 - [MongoDB Basics](https://github.com/ngozinwogwugwu/notes/wiki/MongoDB)

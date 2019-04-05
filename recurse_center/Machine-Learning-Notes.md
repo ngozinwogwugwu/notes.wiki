@@ -5,7 +5,7 @@ I'm using my time at the RC to go through [the fastAI course in machine learning
 - [General Setup](#general-setup)
   - [Using Docker](#using-docker)
   - [Using the RC Cluster](#using-the-rc-cluster)
-- [L1 - Introduction to Random Forests](#L1-introduction-to-random-forests)
+- [L1 - Introduction to Random Forests](#L1---introduction-to-random-forests)
   - [bash tips](#bash-tips)
   - [Python tips](#python-tips)
   - [Machine learning concepts](#machine-learning-concepts)

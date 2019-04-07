@@ -14,6 +14,7 @@
 
 ## General Reading:
 - [March Articles](https://github.com/ngozinwogwugwu/notes/wiki/March-Articles)
+- [April Articles](https://github.com/ngozinwogwugwu/notes/wiki/April-Articles)
 - [Bash Basics](https://github.com/ngozinwogwugwu/notes/wiki/Bash-Notes)
 
 ## Docker:

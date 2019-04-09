@@ -84,12 +84,12 @@ This isn't needed for the machine learning class, but if you're taking the deep 
 
 ssh into RC cluster:
 `ssh nwogwugwu@mercer.cluster.recurse.com`
-activate fastai:
-`source activate fastai`
-set up port forwarding (on local machine):
-`ssh -N -f -L localhost:8888:localhost:6565 nwogwugwu@mercer.cluster.recurse.com`
-run the jupyter notebook:
-`jupyter notebook --no-browser --port 6565`
+
+activate fastai: `source activate fastai`
+
+set up port forwarding (on local machine): `ssh -N -f -L localhost:8888:localhost:6565 nwogwugwu@mercer.cluster.recurse.com`
+
+run the jupyter notebook: `jupyter notebook --no-browser --port 6565`
 
 
 ## L1 - Introduction to Random Forests

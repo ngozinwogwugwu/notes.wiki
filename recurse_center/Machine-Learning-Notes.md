@@ -41,6 +41,12 @@ docker build -t fastai_course .
 
 docker run -p 8888:8888 fastai_course
 ```
+
+Your terminal should prompt you with the container's prompt. Use conda to install the fastai stuff
+```bash
+conda install -c pytorch -c fastai fastai
+```
+
 After this, you can stop and start the container whenever you want
 - press `ctrl-c` to shut down the notebook server. Leaves container on disk so that you can restart it later
 - to restart:

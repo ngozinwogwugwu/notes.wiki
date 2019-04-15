@@ -42,9 +42,26 @@ docker build -t fastai_course .
 docker run -p 8888:8888 fastai_course
 ```
 
-Your terminal should prompt you with the container's prompt. Use conda to install the fastai stuff
+Your terminal should prompt you with the container's prompt. Use conda to install the fastai stuff. [Here's an article about how much it sucks](https://medium.com/@GuruAtWork/fast-ai-lesson-1-7fc38e978d37)
 ```bash
 conda install -c pytorch -c fastai fastai
+conda install -c conda-forge bcolz
+pip install opencv-python
+conda install graphviz
+conda install python-graphviz
+pip install sklearn_pandas
+pip install isoweek
+
+pip install pandas_summary &&
+pip install torchtext &&
+pip install feather-format  &&
+pip install jupyter_contrib_nbextensions &&
+pip install plotnine  &&
+pip install docrepr &&
+pip install awscli &&
+pip install kaggle-cli &&
+pip install pdpbox &&
+pip install seaborn
 ```
 
 After this, you can stop and start the container whenever you want
@@ -134,6 +151,9 @@ wc -l Train.csv
 - **[Curse of dimensionality](https://en.wikipedia.org/wiki/Curse_of_dimensionality)**: Apparently _not quite true_. It's the idea that the more columns/dimentions you add, the more likely you have a point that is on the edge of at least one dimention, so the distance between points becomes less meaningful. This isn't quite true because _k-nearest neighbors works well, regardless of dimentions_
 - **[No free lunch theorem](https://en.wikipedia.org/wiki/No_free_lunch_theorem)**: Apparently _not quite true_. Mathematical folklore theorem that says that no mathematical model fits perfectly for any dataset. _Real world datasets generally aren't random_, so you can have useful models for things
 
+
+Note: When you're working with machine learning, it's important to know what your goal is. In the case of the bulldozer problem, we're looking for the **RMSLE**, or the _root mean squared log error_ 
+
 ### Jupyter notebook tips
 If you include these in a Jupyter notebook, the stuff will auto-reload
 ``` python
@@ -150,5 +170,74 @@ include this if you want to make plots inside of a notebook
 `shift+tab` on a function displays more information. You can hit those keys once, twice or three times, depending on the amount of information you want
 
 If you're missing a library in the Jupyter Notebook, feel free to `pip install the_library` in the terminal. You may need to restart your kernel.
+
+
+## L2 - Random Forest Deep Dive
+
+The fastai library
+- opinionated
+- it's part of the fastai repo, so you could use it in your own code
+
+to create a symlink:
+``` bash
+ln -s /path/to/source/ ./destination
+```
+symlink is something that can live inside your repo/directory
+evaluation metrics
+root mean squared error
+
+We need all of our columns to be numbers
+- replace date with a set of columns (is start quarter, what's the year, ...)
+- train_cats to replace strings with categories `df_raw.UsageBand`. Category is a pandas class. We replace every categorical column with their codes using `proc_df`
+- continuous columns with missing values, we populated with the median value. Then we added a boolean column to indicate whether that column was missing
+
+Once you have the data in the right way, you can fit the data
+``` python
+model = RandomForestRegressor(n_jobs=-1)
+model.fit(dataframe, y)
+model.score(dataframe, y)
+```
+The result from this code is a number between negative infinity and one (like `0.9823743627283`), which is your *r-squared*
+- **r-squared**: or [Coefficient of determination](https://en.wikipedia.org/wiki/Coefficient_of_determination) - the proportion of the variance in the dependent variable that is predictable from the independent variable(s)
+- **overfitting**: when your model has high varience. It becomes very good at predicting points in your dataset, but bad at predicting points outside of it
+- **validation set**: helps us diagnose overfitting
+- **hyperparameters**: parameters that we use to tune our model
+
+### speeding things up
+you can randomly sample data. This will make your model less accurate, but it will let you work faster. When you're happy with your model, you can try again with the full dataset
+
+### Single tree
+A tree is a series of binary decisions. For each decision, you're splitting out the data based on a parameter. You choose the parameter out of the set of possible parameters to choose from for this dataset. You determine which parameter to use by getting the most different weighted average for the two sets of data that got split out. Do this over and over again until each node has only one datapoint in it
+- your r-squared value ends up being one, because you can perfectly predict what's in the dataset. This means that you're overfitting.
+
+How do we get around this? We split up the dataset into _n_ subsets, randomly. We make single trees for each of them, and each tree will be overfitting in a different way. When we combine them together, the errors should (for the most part) cancel each other out. _this is a random forest_
+
+- the number of trees that you use is a hyperparameter
+
+- Out of bag samples
+- out of bag predictions
+- out of bag score
+- subsampling
+- min_samples_leaf -> the higher this is the more the tree will generalize. It will also mean fewer computations and can result in less volotility
+- **column sampling**: every binary split, we choose from a different subset of columns. `max_features` parameter
+
+### Bagging
+
+
+## Important commands
+``` python
+# Get a dataframe from a csv
+raw_dataframe = pd.read_csv(f'{PATH}Train.csv', low_memory=False, parse_dates=["saledate"])
+
+# Display that dataframe
+display(raw_dataframe.tail().T)
+
+# Make a model (random forest regressor). the n_jobs=-1 means you don't have to restrict the number of jobs
+model = RandomForestRegressor(n_jobs=-1)
+
+```
+
+
+
 
 

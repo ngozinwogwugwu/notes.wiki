@@ -10,6 +10,11 @@ I'm using my time at the RC to go through [the fastAI course in machine learning
   - [Python tips](#python-tips)
   - [Machine learning concepts](#machine-learning-concepts)
   - [Jupyter notebook tips](#jupyter-notebook-tips)
+- [L2 - Random Forest Deep Dive](#l2---random-forest-deep-dive)
+  - [speeding things up](#speeding-things-up)
+  - [Single tree](#single-tree)
+  - [Bagging](#bagging)
+- [Important Commands](#important-commands)
 
 ## General Setup
 
@@ -210,6 +215,7 @@ you can randomly sample data. This will make your model less accurate, but it wi
 A tree is a series of binary decisions. For each decision, you're splitting out the data based on a parameter. You choose the parameter out of the set of possible parameters to choose from for this dataset. You determine which parameter to use by getting the most different weighted average for the two sets of data that got split out. Do this over and over again until each node has only one datapoint in it
 - your r-squared value ends up being one, because you can perfectly predict what's in the dataset. This means that you're overfitting.
 
+### Bagging
 How do we get around this? We split up the dataset into _n_ subsets, randomly. We make single trees for each of them, and each tree will be overfitting in a different way. When we combine them together, the errors should (for the most part) cancel each other out. _this is a random forest_
 
 - the number of trees that you use is a hyperparameter
@@ -220,8 +226,6 @@ How do we get around this? We split up the dataset into _n_ subsets, randomly. W
 - subsampling
 - min_samples_leaf -> the higher this is the more the tree will generalize. It will also mean fewer computations and can result in less volotility
 - **column sampling**: every binary split, we choose from a different subset of columns. `max_features` parameter
-
-### Bagging
 
 
 ## Important commands

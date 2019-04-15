@@ -239,6 +239,20 @@ display(raw_dataframe.tail().T)
 # Make a model (random forest regressor). the n_jobs=-1 means you don't have to restrict the number of jobs
 model = RandomForestRegressor(n_jobs=-1)
 
+# extract date fields from datetime fields, puts them into categories
+add_datepart(df_raw, 'saledate')
+df_raw.saleYear.head()
+
+# convert strings to pandas categories
+train_cats(df_raw)
+df_raw.UsageBand.cat.categories
+df_raw.UsageBand.cat.set_categories(['High', 'Medium', 'Low'], ordered=True, inplace=True)
+df_raw.UsageBand = df_raw.UsageBand.cat.codes
+
+# save data to feather file
+os.makedirs('tmp', exist_ok=True)
+df_raw.to_feather('tmp/bulldozers-raw')
+
 ```
 
 

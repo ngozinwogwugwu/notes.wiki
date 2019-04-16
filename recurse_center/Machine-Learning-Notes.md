@@ -227,6 +227,48 @@ How do we get around this? We split up the dataset into _n_ subsets, randomly. W
 - min_samples_leaf -> the higher this is the more the tree will generalize. It will also mean fewer computations and can result in less volotility
 - **column sampling**: every binary split, we choose from a different subset of columns. `max_features` parameter
 
+## L2 - Model Interpretation
+`proc_df` does a lot of things:
+- populates missing rows with medians
+- addsa a bool column do inticate whether that row includes the value
+- turns categorical objects into pandas code
+
+It won't work perfectly under some circumstances. For instance:
+- if the test set and the validation set have different columns that are missing
+- the median for the test set might be different
+
+- **star schema**: a [data warehousing](https://github.com/ngozinwogwugwu/notes/wiki/DDIA-Storage-and-Retrieval#data-warehousing) schema. Includes a central transactions table and a set of "metadata tables" that it joins to
+- **snowflake schema**: a super star schema. The metadata tables have _their own_ metadata tables
+- It's not uncommon to pull separate datasets (like a list of holidays) to act as metadata on your dataset
+- standard deviation of the predictions tells us the relative confidence of the predictions. Trees that deviate might be less reliable
+
+- **data leakage**: data that shows up in the training data that wouldn't show up in real life
+- **colinearity**: when one column can predict another (they're linearly related)
+- **feature importance**: tells us which columns matter within a random forest. Generally, there's only a handful of things that matter, and you can get away with discarding the least important columns. It could make it faster to train your model. **how does this work?**
+  1. shuffle each column in the dataset
+  2. see how much the score suffered
+
+## L3 - Feature Importance, Tree Interpreter
+Here are some hyperparameters:
+- set_rf_samples
+- min_samples_leaf
+- max_features
+- max_n_cat
+
+### one-hot encoding
+for categorical features with relatively few categories. We can split them up into a set of boolean columns, where `max_n_cat` determines which features are eligible
+- **cardinality**: number of usage bands. This is what we compare with `max_n_cat`
+
+### Removing Redundant Features
+- **dendrogram**: a tree diagram. This will help us determine which columns are related
+- **hierarchical clustering**: look at every pair of objects, find the closest ones. This is how our dendrograms get plotted
+- **correlation coefficients**: tell you how aligned two variables are. Assumes linearity
+- **rank correlation**: replace every `x` with its rank and every `y` with _its_ rank. This makes a linear plot, which is needed for hierarchical clustering
+- **spearman's r**: name of the most popular rank correlation
+
+### Partial dependence
+For reatures that are important, how do they relate to the dependent variables?
+- sometimes, just looking at a univariate plot won't give you a clear relationship between the feature and the dependent variables. You can plot out prices in a way that's not affected by other variables using an *ICEplot* or a *PDP interaction plot*
 
 ## Important commands
 ``` python

@@ -8,6 +8,7 @@
 
 ## Recurse Center Learning
 - [Machine Learning](https://github.com/ngozinwogwugwu/notes/wiki/Machine-Learning-Notes)
+- [RSA Intro](https://github.com/ngozinwogwugwu/notes/wiki/RSA-Introduction)
 
 ## Databases
 - [MongoDB Basics](https://github.com/ngozinwogwugwu/notes/wiki/MongoDB)

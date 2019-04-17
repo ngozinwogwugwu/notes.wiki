@@ -4,7 +4,7 @@
 - **private key**: decrypts messages. It includes *d* and *n*, where *d* is the *decryption exponent*
 - *n* here is the *modulus*
 
-So basically, you generate a RSA key pair and give out your public key. Whoever you gave your public key to can use it to encrypt a message and send it to you. You use your private key to decrypt the message, and since the algorithm is asymmetric, no one can use the public key to decrypt messages.
+So basically, you generate an RSA key pair and give out your public key. Whoever you gave your public key to can use it to encrypt a message and send it to you. You use your private key to decrypt the message, and since the algorithm is asymmetric, no one can use the public key to decrypt messages.
 
 Here are the terms we'll use here:
 - *C* = encrypted message
@@ -16,9 +16,9 @@ Here are the terms we'll use here:
 - *T* = Totient
 
 ## Important Ideas
-- **Totient**:
 - **Relatively Prime**: A pair of numbers is relatively prime if they don't share any factors
-- **Congruence**:
+- **Totient**: Number of ints (between 1 and *n*) that are relatively prime with *n*
+- **Congruence**: If you can divide the difference of two numbers by another number and get an integer as an answer, they're congruent ([here's a better explaination](http://mathworld.wolfram.com/Congruence.html))
 
 ## Generating Public/Private key pairs
 - **step 1**: generate two distinct primes, *p* and *q*

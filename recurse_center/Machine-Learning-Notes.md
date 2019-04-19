@@ -15,7 +15,7 @@ I'm using my time at the RC to go through [the fastAI course in machine learning
   - [Single tree](#single-tree)
   - [Bagging](#bagging)
 - [L3 - Feature Importance, Tree Interpreter](#L3---Feature-Importance,-Tree-Interpreter)
-  - [one-hot encoding](#one---hot-encoding)
+  - [one-hot encoding](#one-hot-encoding)
   - [Removing Redundant Features](Removing-Redundant-Features)
   - [Partial dependence](Partial-dependence)
 - [Important Commands](#important-commands)
